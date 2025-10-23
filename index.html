@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Video Slider</title>
+  </head>
+  <body>
+    <section class="slider">
+      <div class="slider__container">
+        <div class="slider__item active">
+          <i class="fa-solid fa-circle-play"></i>
+          <video src="videos/forest.mp4" autoplay loop muted></video>
+          <h1 class="slider__heading">Forest</h1>
+        </div>
+
+        <div class="slider__item" style="--i: 4">
+          <i class="fa-solid fa-circle-play"></i>
+          <video src="videos/forest2.mp4" autoplay loop muted></video>
+          <h1 class="slider__heading">Forest</h1>
+        </div>
+
+        <div class="slider__item" style="--i: 3">
+          <i class="fa-solid fa-circle-play"></i>
+          <video src="videos/globe.mp4" autoplay loop muted></video>
+          <h1 class="slider__heading">Globe</h1>
+        </div>
+
+        <div class="slider__item" style="--i: 2">
+          <i class="fa-solid fa-circle-play"></i>
+          <video src="videos/river.mp4" autoplay loop muted></video>
+          <h1 class="slider__heading">River</h1>
+        </div>
+
+        <div class="slider__item" style="--i: 1">
+          <i class="fa-solid fa-circle-play"></i>
+          <video src="videos/waterfall.mp4" autoplay loop muted></video>
+          <h1 class="slider__heading">Waterfall</h1>
+        </div>
+      </div>
+    </section>
+    
+    <script src="app.js"></script>
+  </body>
+</html>
